@@ -1,18 +1,18 @@
-主要用处：
-JSONEditor功能组件主要用于可视化配置能力的实现，避免用户直接编辑json数据内容
+## JSONEditor功能组件
+> 用于可视化json编辑能力的实现（以可视化表单形式编辑json数据），避免用户直接编辑json数据内容
 
-支持的数据类型：
+### 支持的数据类型
 * 1、支持11种基础类型组件（input、boolean、 date、date-time、 time、 url、 textarea、number、color、radio、 select）
 * 2、支持8个特殊类型组件（Object、Array、Json、datasource、Event、CodeArea、htmlArea、quantity）
 
-特点：
+## 特点
 * 1、弹性布局
 * 2、提供大屏和小屏两种展示模式
 * 3、支持11种基础类型组件（input、boolean、 date、date-time、 time、 url、 textarea、number、color、radio、 select）
 * 4、支持8个特殊类型组件（Object、Array、Json、datasource、Event、CodeArea、htmlArea、quantity）
 * 5、支持JSONView源码模式：Object和Array类型可查看源码模式，也可以在JSONEditor的配置中将jsonView设置为true切换到全局源码模式。
 
-【11种基础类型组件简介】
+### 11种基础类型组件简介
 * 1、input 文本输入类型组件
 * 2、textarea 多行文本输入类型组件
 * 3、boolean 开发选择类型组件
@@ -26,7 +26,7 @@ JSONEditor功能组件主要用于可视化配置能力的实现，避免用户�
 * 11、select 多选类型组件
 
 
-【8个特殊类型组件简介】
+### 8个特殊类型组件简介
 * 1、Quantity  计量单位输入类型(组合类型组件，用于输出尺寸、大小类型的数值)
 * 2、Json  json数据类型组件(用于编辑和展示JSON数据)
 * 3、CodeArea  函数类型组件(用于编辑和展示JS function类型的数据)
