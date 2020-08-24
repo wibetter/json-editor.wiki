@@ -3,13 +3,13 @@
 
 ### 支持的数据类型
 * 支持11种基础类型组件（input、boolean、 date、date-time、 time、 url、 textarea、number、color、radio、 select）
-* 支持8个特殊类型组件（Object、Array、Json、datasource、Event、CodeArea、htmlArea、quantity）
+* 支持9个特殊类型组件（Object、Array、Json、datasource、dynamic-data、Event、CodeArea、htmlArea、quantity）
 
 ## 特点
 1. 弹性布局
 1. 提供大屏和小屏两种展示模式
 1. 支持11种基础类型组件（input、boolean、 date、date-time、 time、 url、 textarea、number、color、radio、 select）
-1. 支持8个特殊类型组件（Object、Array、Json、datasource、Event、CodeArea、htmlArea、quantity）
+1. 支持9个特殊类型组件（Object、Array、Json、datasource、dynamic-data、Event、CodeArea、htmlArea、quantity）
 1. 支持JSONView源码模式：Object和Array类型可查看源码模式，也可以在JSONEditor的配置中将jsonView设置为true切换到全局源码模式。
 
 ### 11种基础类型组件简介
@@ -26,7 +26,7 @@
 1. select 多选类型组件
 
 
-### 8个特殊类型组件简介
+### 9个特殊类型组件简介
 1. Quantity  计量单位输入类型(组合类型组件，用于输出尺寸、大小类型的数值)
 1. Json  json数据类型组件(用于编辑和展示JSON数据)
 1. CodeArea  函数类型组件(用于编辑和展示JS function类型的数据)
@@ -35,4 +35,5 @@
 1. Array  数组类型组件，一级子项只能放置Object对象类型，其Object子项可嵌套11种基础类型组件和Array复杂类型（Object子项没有放开嵌套Object，避免数据过于复杂）
 1. DataSource  数据源类型组件，包含本地数据源类型和远程数据源类型
 1. Event 事件类型组件，包含触发事件类型和注册监听事件类型
+1. DynamicData 动态数据组件，用于定义一个动态抓取第三方接口数据的组件
 
