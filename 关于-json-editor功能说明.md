@@ -1,10 +1,10 @@
 ## JSONEditor功能组件
 > 用于可视化json编辑能力的实现（以可视化表单形式编辑json数据）
 
-JSON数据内容
+### JSON数据内容  
 ![image](https://user-images.githubusercontent.com/11958920/97521887-71a26d80-19d9-11eb-82d5-348d0ac41c70.png)
 
-对应的JSONEditor界面
+### 对应的JSONEditor界面  
 ![image](https://user-images.githubusercontent.com/11958920/97521856-68b19c00-19d9-11eb-8236-49cd35e2b14b.png)
 
 
