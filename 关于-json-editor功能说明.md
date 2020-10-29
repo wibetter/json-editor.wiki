@@ -1,5 +1,5 @@
 ## JSONEditor功能组件
-> 用于可视化json编辑能力的实现（以可视化表单形式编辑json数据），避免用户直接编辑json数据内容
+> 用于可视化json编辑能力的实现（以可视化表单形式编辑json数据）
 
 ### 支持的数据类型
 * 支持11种基础类型组件（input、boolean、 date、date-time、 time、 url、 textarea、number、color、radio、 select）
