@@ -1,11 +1,15 @@
 ## JSONEditor功能组件
 > 用于可视化json编辑能力的实现（以可视化表单形式编辑json数据）
 
-### JSON数据内容  
+JSON数据内容：  
 ![image](https://user-images.githubusercontent.com/11958920/97521887-71a26d80-19d9-11eb-82d5-348d0ac41c70.png)
 
-### 对应的JSONEditor界面  
+对应的JSONEditor界面：  
 ![image](https://user-images.githubusercontent.com/11958920/97521856-68b19c00-19d9-11eb-8236-49cd35e2b14b.png)
+
+***
+
+
 
 
 ### 支持的数据类型
@@ -43,4 +47,3 @@
 1. DataSource  数据源类型组件，包含本地数据源类型和远程数据源类型
 1. Event 事件类型组件，包含触发事件类型和注册监听事件类型
 1. DynamicData 动态数据组件，用于定义一个动态抓取第三方接口数据的组件
-
